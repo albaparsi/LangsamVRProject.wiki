@@ -31,3 +31,5 @@ To access and run the project, the user would open the Unity project, load the m
 ### **Challenges and Future Work**
 
 ### **AI Usage**
+
+AI was used as a helper during the development process to figure out the steps needed for different tasks. It was especially useful for understanding how to approach certain features, where to find tools or settings in Unity, and what sequence of steps to follow when solving technical issues.
