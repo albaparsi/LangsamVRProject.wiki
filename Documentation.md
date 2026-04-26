@@ -1,12 +1,12 @@
 Welcome to the LangsamVRProject wiki!
 
-**Motivation**
+### **Motivation**
 
 The goal was to create an indoor environment where people can move around naturally, interact with objects on tables, and observe non-player characters behaving inside the space.
 
 Also, the motivation behind this project was to explore how VR can feel more immersive than the desktop applications. Player can enter the room, walk around it, pick up objects, and trigger reactions from characters by approaching them. We wanted to combine environment design, object interaction, and character behaviors into one complete VR experience.
 
-**Design**
+###**Design**
 
 It takes place inside a Langsam Library room environment. The room has walls, flooring, tables, and furniture arranged so the player can navigate naturally through the space. The room was designed to feel interactive rather than empty. Furniture placement was important because it created movement paths for characters and gave users surfaces to place objects.
 
