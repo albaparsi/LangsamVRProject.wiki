@@ -17,3 +17,9 @@ We also used one of the wolf characters to have him move around the room. The ot
 Several grabbable objects were added to the room. The player can use Meta Quest controllers to pick up and move objects. Physics and collision systems were adjusted so objects such as laptop, mug, phones, room props can rest on tables instead of falling through surfaces.
 
 We also wanted the room to feel active and believable. Instead of static decorations, the environment contains moving characters, interactive objects, and triggered responses.
+
+### **Process**
+
+### **Challenges and Future Work**
+
+### **AI Usage**
